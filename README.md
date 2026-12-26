@@ -1,6 +1,6 @@
 Ce travail a été réalisé avec Power BI à partir de données d'Expresso télécom publié lors d'un challenge de prédiction du churn client lancé en 2021. Ce travail est non affilié à Expresso.Vous trouverez plus détails sur le projet dans le rapport pdf partagé sur cette espace de travail.
 
-Lien de l'application Expresso_Churn_Analytics sur Power BI  : https://app.powerbi.com/Redirect?action=OpenApp&appId=0385090d-088c-4311-96d8-f6d3f8a105f8&ctid=ee69ea9b-9052-4e3f-9b7e-85b6dc49f9d3&experience=power-bi
+Lien de l'application Expresso_Churn_BI_Analytics sur Power BI  : https://app.powerbi.com/Redirect?action=OpenApp&appId=0385090d-088c-4311-96d8-f6d3f8a105f8&ctid=ee69ea9b-9052-4e3f-9b7e-85b6dc49f9d3&experience=power-bi
 
 Ci-dessous, vous trouverez quelques images du rapport.
 <img width="969" height="545" alt="image" src="https://github.com/user-attachments/assets/e3109d29-7e6a-45c9-9728-fa91e1c417bc" />
